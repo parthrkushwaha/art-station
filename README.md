@@ -2,6 +2,14 @@
 
 Art-Station is a web-based e-commerce application developed using React.js, JavaScript and Bootstrap. It provides an online platform where users can explore products, manage their shopping cart and access user authentication features.
 
+
+## Screenshots
+
+### Home Page
+
+![Art-Station Home Page](home-page.png)
+
+
 ## Features
 
 - Product listing and browsing
